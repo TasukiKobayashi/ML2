@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-02-25T13:45:05.639812Z",
+  "metrics_file": "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\clustering_metrics.json",
+  "user_assignments_file": "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\user_cluster_assignments_from_lastfm_notebook.csv",
+  "plots": [
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\bicluster_block_density_heatmap.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\bicluster_user_distribution.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\feature_correlation_heatmap.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\k_stability.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_cluster_distribution.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_elbow_curve.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_pca_2d.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_silhouette.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_user_distribution.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\matrix_sparsity_histograms.png",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\matrix_visualization.png"
+  ],
+  "other_csvs": [
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\bicluster_artist_counts.csv",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\bicluster_summary_stats.csv",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\bicluster_user_counts.csv",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\feature_correlation.csv",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\kmeans_cluster_counts.csv",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\notebooks\\results\\matrix_sparsity_summary.csv"
+  ],
+  "models": [
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\models\\bicluster_model.pkl",
+    "c:\\Users\\NCPC\\OneDrive\\Desktop\\ML2\\Grp\\lastfm-clustering-project\\models\\kmeans_model.pkl"
+  ],
+  "metrics": {
+    "kmeans": {
+      "silhouette": -0.024082548822284763,
+      "davies_bouldin": 0.7328298926942592,
+      "calinski_harabasz": 2.5057558483924653,
+      "n_clusters": 8
+    },
+    "biclustering": {
+      "avg_block_density": 0.011624713001884918,
+      "n_user_biclusters": 10
+    },
+    "agreement": {
+      "adjusted_rand_index": 0.003803112836786505,
+      "normalized_mutual_info": 0.01041727211965841
+    }
+  },
+  "matrix_shape": [
+    1887,
+    17203
+  ],
+  "matrix_nonzeros": 92398
+}

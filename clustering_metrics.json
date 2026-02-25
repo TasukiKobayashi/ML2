@@ -1,0 +1,16 @@
+{
+  "kmeans": {
+    "silhouette": -0.024082548822284763,
+    "davies_bouldin": 0.7328298926942592,
+    "calinski_harabasz": 2.5057558483924653,
+    "n_clusters": 8
+  },
+  "biclustering": {
+    "avg_block_density": 0.011624713001884918,
+    "n_user_biclusters": 10
+  },
+  "agreement": {
+    "adjusted_rand_index": 0.003803112836786505,
+    "normalized_mutual_info": 0.01041727211965841
+  }
+}

@@ -1,0 +1,8 @@
+,value
+n_user_biclusters,10.0
+n_artist_biclusters,10.0
+user_counts_mean,188.7
+user_counts_std,309.5706865967771
+artist_counts_mean,1720.3
+artist_counts_std,2078.7756035705247
+overall_avg_block_density,0.0010572836363129247
